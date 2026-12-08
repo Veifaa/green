@@ -1,0 +1,1 @@
+.footer{margin-top:64px;margin-bottom:32px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}.grid section{background:#f1f3ef;border-radius:12px;padding:20px}.grid p{color:#535e52;margin-bottom:4px}.grid a,.grid strong{font-weight:750}.grid a{text-decoration:underline}
